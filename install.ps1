@@ -37,7 +37,7 @@ foreach ($n in 'python', 'python3') { $c = Get-Command $n -ErrorAction SilentlyC
 $cands += Get-ChildItem (Join-Path $env:LOCALAPPDATA 'Programs\Python\Python3*\python.exe') -ErrorAction SilentlyContinue | Sort-Object FullName -Descending | ForEach-Object FullName
 $cands += Get-ChildItem (Join-Path $env:USERPROFILE '.rhinocode\py3*\python.exe') -ErrorAction SilentlyContinue | Sort-Object FullName -Descending | ForEach-Object FullName
 $py = $cands | Where-Object { $_ -and (Test-Path $_) -and ($_ -notmatch 'WindowsApps') } | Select-Object -First 1
-if (-not $py) { throw 'No python.exe found. Open Rhino 8 once and run any Python script in its Script Editor (that installs Rhino''s Python), or install Python 3 from python.org. Then run this installer again.' }
+if (-not $py) { throw 'No python.exe found. Open Rhino once and run any Python script in its Script Editor (that installs Rhino''s Python), or install Python 3 from python.org. Then run this installer again.' }
 Write-Host "Python: $py"
 
 # 3. Claude Desktop config. The Microsoft Store / MSIX build keeps its own copy, so both places are updated.

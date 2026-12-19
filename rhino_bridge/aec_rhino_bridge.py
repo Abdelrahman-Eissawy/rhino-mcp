@@ -1,7 +1,7 @@
 #! python3
 # -*- coding: utf-8 -*-
 """
-AEC MCP Rhino + Grasshopper bridge  (runs INSIDE Rhino 8, CPython 3)
+AEC MCP Rhino + Grasshopper bridge  (runs INSIDE Rhino 8 or newer, CPython 3)
 
 Starts a small localhost TCP server inside Rhino. The two MCP servers
 (rhino_mcp_server.py and grasshopper_mcp_server.py) send JSON commands here;

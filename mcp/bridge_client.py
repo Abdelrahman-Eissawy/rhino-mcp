@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BRIDGE_PATH = os.path.normpath(os.path.join(HERE, "..", "rhino_bridge", "aec_rhino_bridge.py"))
 
 NOT_RUNNING = (
-    "Cannot reach the Rhino bridge on %s:%d. Make sure Rhino 8 is open and the bridge is running. "
+    "Cannot reach the Rhino bridge on %s:%d. Make sure Rhino (8 or newer) is open and the bridge is running. "
     "In Rhino's command line type:  _-ScriptEditor _Run \"%s\"  "
     "(the installer can add this to Rhino's startup commands so it runs automatically)."
 )

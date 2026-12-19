@@ -7,7 +7,7 @@ Want Claude to build Grasshopper definitions too? Add [grasshopper-mcp](https://
 ## What you need
 
 - Windows 10 or 11
-- Rhino 8 or newer (the bridge runs in Rhino's Python 3 Script Editor, which Rhino 7 does not have)
+- Rhino 8 or newer, tested on Rhino 9 (the bridge runs in Rhino's Python 3 Script Editor, which Rhino 7 does not have)
 - [Claude Desktop](https://claude.ai/download)
 
 No pip packages are needed. The server only uses the Python standard library, and it can run on the Python that ships with Rhino.

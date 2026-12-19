@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Rhino MCP server (stdio). Forwards tool calls to the bridge running inside Rhino 8.
+Rhino MCP server (stdio). Forwards tool calls to the bridge running inside Rhino 8 or newer.
 Run:  python rhino_mcp_server.py
 """
 import os
@@ -29,7 +29,7 @@ FILTER_PROPS = {
     "selected_only": {"type": "boolean"},
 }
 
-INSTRUCTIONS = """Controls a live Rhino 8 session (AEC MCP bridge).
+INSTRUCTIONS = """Controls a live Rhino session (Rhino 8 or newer) (AEC MCP bridge).
 Workflow tips:
 - Start with rhino_status / rhino_document_info to learn units and layers. All coordinates are in model units.
 - Prefer the structured tools (create/transform/boolean/layers). They return object ids and are undoable as one step.
